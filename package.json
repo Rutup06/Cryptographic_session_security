@@ -1,0 +1,28 @@
+{
+  "name": "secure-auth-pipeline",
+  "version": "1.0.0",
+  "description": "Cryptographically signed HTTP-only SameSite cookie authentication pipeline with token rotation and sliding-window rate limiting",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node demo.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "authentication",
+    "jwt",
+    "http-only-cookies",
+    "samesite",
+    "rate-limiting",
+    "sliding-window",
+    "owasp",
+    "security"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
